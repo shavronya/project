@@ -2,9 +2,211 @@
 <html lang="ru">
 <head>
   <meta charset="UTF-8">
-  <title>Project</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Портфолио мультидизайнера</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>Hello, World!</h1>
+
+  <header class="header">
+    <nav class="nav">
+      <div class="logo">ДИЗАЙНЕР</div>
+      <ul class="nav-links">
+        <li><a href="#cases">Кейсы</a></li>
+        <li><a href="#about">Обо мне</a></li>
+        <li><a href="#services">Услуги</a></li>
+        <li><a href="#process">Этапы работы</a></li>
+        <li><a href="#contacts">Контакты</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- 1. Первый экран -->
+  <section class="hero" id="hero">
+    <div class="container">
+      <p class="hero-tag">Мультидизайнер</p>
+      <h1 class="hero-title">Создаю визуальные решения,<br>которые работают</h1>
+      <p class="hero-sub">Разработка сайтов, айдентика, полиграфия — от идеи до финального результата</p>
+      <div class="hero-actions">
+        <a href="#cases" class="btn btn-primary">Смотреть кейсы</a>
+        <a href="#contacts" class="btn btn-outline">Обсудить проект</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. Кейсы -->
+  <section class="section" id="cases">
+    <div class="container">
+      <h2 class="section-title">Кейсы</h2>
+      <p class="section-sub">Избранные проекты из разных направлений</p>
+      <div class="cases-grid">
+        <div class="case-card">
+          <div class="case-img placeholder-img"></div>
+          <div class="case-info">
+            <span class="case-tag">Сайт</span>
+            <h3>Название проекта</h3>
+            <p>Разработка корпоративного сайта для компании из сферы B2B. Проектирование структуры, дизайн, вёрстка.</p>
+          </div>
+        </div>
+        <div class="case-card">
+          <div class="case-img placeholder-img"></div>
+          <div class="case-info">
+            <span class="case-tag">Айдентика</span>
+            <h3>Название проекта</h3>
+            <p>Разработка фирменного стиля для стартапа: логотип, цветовая палитра, типографика, брендбук.</p>
+          </div>
+        </div>
+        <div class="case-card">
+          <div class="case-img placeholder-img"></div>
+          <div class="case-info">
+            <span class="case-tag">Полиграфия</span>
+            <h3>Название проекта</h3>
+            <p>Серия рекламных материалов: каталог, флаеры, баннеры. Подготовка макетов к печати.</p>
+          </div>
+        </div>
+        <div class="case-card">
+          <div class="case-img placeholder-img"></div>
+          <div class="case-info">
+            <span class="case-tag">Сайт</span>
+            <h3>Название проекта</h3>
+            <p>Лендинг для продукта с высокой конверсией. UX-исследование, прототип, финальный дизайн.</p>
+          </div>
+        </div>
+        <div class="case-card">
+          <div class="case-img placeholder-img"></div>
+          <div class="case-info">
+            <span class="case-tag">Айдентика</span>
+            <h3>Название проекта</h3>
+            <p>Ребрендинг существующей компании: обновление логотипа и всех носителей фирменного стиля.</p>
+          </div>
+        </div>
+        <div class="case-card">
+          <div class="case-img placeholder-img"></div>
+          <div class="case-info">
+            <span class="case-tag">Полиграфия</span>
+            <h3>Название проекта</h3>
+            <p>Упаковка для линейки продуктов. Разработка концепции, иллюстрации, подготовка к производству.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Обо мне -->
+  <section class="section section-dark" id="about">
+    <div class="container about-wrap">
+      <div class="about-img placeholder-img"></div>
+      <div class="about-text">
+        <h2 class="section-title">Обо мне</h2>
+        <p>Меня зовут [Имя]. Я мультидизайнер с опытом более 5 лет. Работаю на стыке визуальных коммуникаций, веб-дизайна и брендинга.</p>
+        <p>Моя задача — не просто сделать красиво, а создать решение, которое решает конкретные бизнес-задачи. Я погружаюсь в продукт, изучаю аудиторию и строю визуальный язык, который говорит с людьми.</p>
+        <p>За время работы реализовал(а) более 50 проектов для клиентов из России и других стран.</p>
+        <ul class="skills-list">
+          <li>Figma, Adobe Illustrator, Photoshop</li>
+          <li>HTML / CSS — базовая вёрстка</li>
+          <li>Webflow, Tilda</li>
+          <li>Подготовка к печати и производству</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Услуги -->
+  <section class="section" id="services">
+    <div class="container">
+      <h2 class="section-title">Услуги</h2>
+      <p class="section-sub">Что я делаю и чем могу быть полезен(а)</p>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon">🌐</div>
+          <h3>Разработка сайтов</h3>
+          <p>Лендинги, корпоративные сайты, интернет-магазины. Проектирование структуры, UX/UI дизайн, вёрстка или сборка на конструкторе.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">✦</div>
+          <h3>Айдентика и брендинг</h3>
+          <p>Разработка логотипа, фирменного стиля, брендбука. Создание целостного визуального образа бренда.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">◻</div>
+          <h3>Полиграфная продукция</h3>
+          <p>Каталоги, упаковка, флаеры, баннеры, визитки. Дизайн и подготовка макетов к печати по стандартам типографий.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Этапы работы -->
+  <section class="section section-dark" id="process">
+    <div class="container">
+      <h2 class="section-title">Этапы работы</h2>
+      <p class="section-sub">Прозрачный процесс от первого контакта до сдачи проекта</p>
+      <div class="steps">
+        <div class="step">
+          <div class="step-num">01</div>
+          <div class="step-body">
+            <h3>Бриф и знакомство</h3>
+            <p>Обсуждаем задачу, цели, аудиторию и бюджет. Я задаю вопросы, чтобы понять суть проекта и его контекст.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">02</div>
+          <div class="step-body">
+            <h3>Анализ и концепция</h3>
+            <p>Изучаю конкурентов и референсы, формирую стратегию и предлагаю концептуальное направление.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">03</div>
+          <div class="step-body">
+            <h3>Дизайн и согласование</h3>
+            <p>Разрабатываю дизайн, презентую результат, вношу правки. До двух раундов правок включено в стоимость.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">04</div>
+          <div class="step-body">
+            <h3>Финализация и сдача</h3>
+            <p>Готовлю финальные файлы в нужных форматах, передаю исходники и сопроводительную документацию.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">05</div>
+          <div class="step-body">
+            <h3>Поддержка</h3>
+            <p>После сдачи остаюсь на связи. Помогаю с внедрением, отвечаю на вопросы и при необходимости вношу доработки.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Контакты -->
+  <section class="section" id="contacts">
+    <div class="container contacts-wrap">
+      <div class="contacts-text">
+        <h2 class="section-title">Контакты</h2>
+        <p>Есть проект или вопрос? Напишите — отвечу в течение дня.</p>
+        <ul class="contacts-list">
+          <li><span>Email</span> <a href="mailto:hello@example.com">hello@example.com</a></li>
+          <li><span>Telegram</span> <a href="#">@username</a></li>
+          <li><span>Behance</span> <a href="#">behance.net/username</a></li>
+        </ul>
+      </div>
+      <form class="contact-form">
+        <input type="text" placeholder="Ваше имя" />
+        <input type="email" placeholder="Email" />
+        <textarea placeholder="Расскажите о проекте" rows="5"></textarea>
+        <button type="submit" class="btn btn-primary">Отправить</button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 Мультидизайнер. Все права защищены.</p>
+    </div>
+  </footer>
+
 </body>
 </html>
